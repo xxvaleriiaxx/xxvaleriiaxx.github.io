@@ -1,42 +1,55 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="utf-8">
+  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>О кофейне Зерно</title>
-  <meta name="description" content="Коротко о кофейне «Зерно»: кто мы, как варим кофе и почему открываемся так рано.">
-  <style>
-    body { margin: 0 auto; max-width: 720px; padding: 0 20px 40px; font: 16px/1.6 Georgia, serif; color: #2c2926; background: #faf8f4; }
-    header { padding: 28px 0 12px; border-bottom: 1px solid #ddd6cc; }
-    header strong { font-size: 20px; }
-    nav { margin-top: 8px; }
-    nav a { margin-right: 14px; color: #7a5c3e; }
-    main { padding: 20px 0; }
-    h1 { font-size: 28px; margin: 0 0 12px; }
-    h2 { font-size: 20px; margin: 24px 0 8px; }
-    img { display: block; max-width: 100%; height: auto; margin: 16px 0; }
-    footer { border-top: 1px solid #ddd6cc; padding-top: 12px; color: #777; font-size: 14px; }
-  </style>
+  <title>О нас - онлайн-школа курсов IT «КодСтарт»</title>
+  <meta name="description" content="О школе «КодСтарт»: преподаватели-практики, программа курсов IT, методика обучения и поддержка студентов на каждом этапе.">
+  <meta name="keywords" content="о школе курсов IT, преподаватели курсов программирования, методика обучения IT, онлайн-школа КодСтарт">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://xxvaleriiaxx.github.io/about.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="КодСтарт">
+  <meta property="og:title" content="О школе «КодСтарт» - преподаватели и методика обучения">
+  <meta property="og:description" content="Преподаватели-практики, понятная программа и поддержка студентов.">
+  <meta property="og:url" content="https://xxvaleriiaxx.github.io/about.html">
+  <meta property="og:image" content="https://xxvaleriiaxx.github.io/assets/hero.png">
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header>
-    <strong>Кофейня «Зерно»</strong>
-    <nav>
-      <a href="index.html">Главная</a>
-      <a href="about.html">О нас</a>
-      <a href="contacts.html">Контакты</a>
-    </nav>
-  </header>
-
-  <main>
-    <h1>О нас</h1>
-    <p>«Зерно» — небольшая кофейня на тихой улице. Мы сами выбираем зерно и обжариваем его порциями раз в неделю.</p>
-
-    <h1>Как мы работаем</h1>
-    <p>Утром ставим воду, включаем музыку и ждём первых гостей. Если вы любите кофе без спешки — это место для вас.</p>
-    <img src="cover.svg" alt="" width="480">
-  </main>
-
-  <footer>© 2026 Кофейня «Зерно»</footer>
+<header>
+  <div class="bar">
+    <a class="logo" href="index.html">КодСтарт</a>
+    <nav aria-label="Основная навигация"><a href="index.html">Главная</a><a href="courses.html">Курсы</a><a href="about.html" class="active">О нас</a><a href="news.html">Новости</a><a href="contacts.html">Контакты</a></nav>
+  </div>
+</header>
+<main>
+  <section class="content">
+    <p class="breadcrumbs"><a href="index.html">Главная</a> / О нас</p>
+    <h1>О школе «КодСтарт»</h1>
+    <p>Мы помогаем начинающим освоить IT-профессии в удобном онлайн-формате. Школа работает с 2021 года, а программы регулярно обновляются вместе с требованиями работодателей.</p>
+    <h2>Наши преподаватели</h2>
+    <img class="img-wide" src="assets/team.png" alt="Преподаватели школы КодСтарт: Frontend-разработчик, Python-разработчик и QA-инженер">
+    <p>Занятия ведут практикующие специалисты. Подробнее о них - на странице <a href="teachers.html">Преподаватели</a>.</p>
+    <h2>Методика обучения</h2>
+    <h3>Практика вместо теории ради теории</h3>
+    <p>Каждая тема сразу закрепляется заданием. В конце модуля студент добавляет готовый блок в учебный проект.</p>
+    <h3>Поддержка на каждом этапе</h3>
+    <p>Куратор помогает с расписанием и организационными вопросами, а наставник отвечает на вопросы по коду в чате.</p>
+    <h2>Наши принципы</h2>
+    <ul>
+      <li>понятная программа без лишней терминологии;</li>
+      <li>честная обратная связь и разбор ошибок;</li>
+      <li>портфолио из реальных учебных проектов.</li>
+    </ul>
+    <p><a class="btn" href="contacts.html">Связаться со школой</a></p>
+  </section>
+</main>
+<footer>
+<p><a href="index.html">Главная</a> · <a href="courses.html">Курсы</a> · <a href="about.html">О нас</a> · <a href="teachers.html">Преподаватели</a> · <a href="reviews.html">Отзывы</a> · <a href="news.html">Новости</a> · <a href="faq.html">FAQ</a> · <a href="contacts.html">Контакты</a></p>
+<p>&copy; 2026 Онлайн-школа «КодСтарт». Учебный сайт для лабораторных работ по оптимизации веб-приложений.</p>
+</footer>
 </body>
 </html>

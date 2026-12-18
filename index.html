@@ -1,51 +1,70 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="utf-8">
+  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="yandex-verification" content="0be6f2d6c60ea296" />
-  <title>Кофейня Зерно — кофе и выпечка</title>
-  <meta name="description" content="Небольшая кофейня: свежий кофе, простая выпечка и тихие утра. Найдите нас в центре города.">
-  <meta property="og:title" content="Кофейня Зерно — кофе и выпечка">
-  <meta property="og:description" content="Свежий кофе, простая выпечка и тихие утра в центре города.">
-  <meta property="og:image" content="cover.svg">
-  <style>
-    body { margin: 0 auto; max-width: 720px; padding: 0 20px 40px; font: 16px/1.6 Georgia, serif; color: #2c2926; background: #faf8f4; }
-    header { padding: 28px 0 12px; border-bottom: 1px solid #ddd6cc; }
-    header strong { font-size: 20px; }
-    nav { margin-top: 8px; }
-    nav a { margin-right: 14px; color: #7a5c3e; }
-    main { padding: 20px 0; }
-    h1 { font-size: 28px; margin: 0 0 12px; }
-    h2 { font-size: 20px; margin: 24px 0 8px; }
-    img { display: block; max-width: 100%; height: auto; margin: 16px 0; }
-    ul { padding-left: 20px; }
-    footer { border-top: 1px solid #ddd6cc; padding-top: 12px; color: #777; font-size: 14px; }
-  </style>
+  <title>Курсы IT для начинающих - онлайн-обучение программированию</title>
+  <meta name="description" content="Онлайн-курсы IT для начинающих: веб-разработка, Python и тестирование ПО. Практика на реальных проектах, наставники и портфолио.">
+  <meta name="keywords" content="курсы программирования для начинающих, онлайн-курсы IT, обучение веб-разработке, курсы Python с нуля, тестирование ПО">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://xxvaleriiaxx.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="КодСтарт">
+  <meta property="og:title" content="Курсы IT для начинающих - школа «КодСтарт»">
+  <meta property="og:description" content="Онлайн-обучение программированию с практикой и наставниками.">
+  <meta property="og:url" content="https://xxvaleriiaxx.github.io/">
+  <meta property="og:image" content="https://xxvaleriiaxx.github.io/assets/hero.png">
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header>
-    <strong>Кофейня «Зерно»</strong>
-    <nav>
-      <a href="index.html">Главная</a>
-      <a href="about.html">О нас</a>
-      <a href="contacts.html">Контакты</a>
-    </nav>
-  </header>
-
-  <main>
-    <h1>Кофе, который хочется пить медленно</h1>
-    <p>Мы открываемся рано, варим кофе маленькими порциями и печём то, что съедается к первой чашке.</p>
-    <img src="cover.svg" alt="Чашка кофе со сладкой выпечкой" width="480">
-
-    <h2>Что у нас есть</h2>
+<header>
+  <div class="bar">
+    <a class="logo" href="index.html">КодСтарт</a>
+    <nav aria-label="Основная навигация"><a href="index.html" class="active">Главная</a><a href="courses.html">Курсы</a><a href="about.html">О нас</a><a href="news.html">Новости</a><a href="contacts.html">Контакты</a></nav>
+  </div>
+</header>
+<main>
+  <div class="hero">
+    <img src="assets/hero.png" alt="Онлайн-школа КодСтарт: курсы IT для начинающих, веб-разработка, Python и тестирование">
+  </div>
+  <section class="content">
+    <h1>Курсы IT для начинающих</h1>
+    <p>«КодСтарт» - учебная онлайн-школа, где можно с нуля освоить востребованную IT-профессию. Курсы построены на практике: каждый студент пишет код, собирает проекты и получает обратную связь от наставника.</p>
+    <h2>Направления обучения</h2>
+    <div class="grid">
+      <article class="card">
+        <h3><a href="course-web.html">Веб-разработка</a></h3>
+        <p>HTML, CSS, JavaScript и PHP: собираем адаптивные сайты и подключаем формы обратной связи.</p>
+      </article>
+      <article class="card">
+        <h3><a href="course-python.html">Python с нуля</a></h3>
+        <p>Основы синтаксиса, работа с данными и автоматизация задач в учебных проектах.</p>
+      </article>
+      <article class="card">
+        <h3><a href="course-qa.html">Тестирование ПО</a></h3>
+        <p>Ручное тестирование веб-приложений, тест-кейсы, баг-репорты и работа с DevTools.</p>
+      </article>
+    </div>
+    <p><a href="courses.html">Все курсы и программы</a></p>
+    <h2>Как проходит обучение</h2>
     <ul>
-      <li>эспрессо и капучино на свежей обжарке;</li>
-      <li>булочки и кексы, которые меняются каждый день;</li>
-      <li>тихие столики у окна.</li>
+      <li>короткие видеоуроки и конспекты по каждой теме;</li>
+      <li>практические задания с проверкой преподавателем;</li>
+      <li>итоговый проект в портфолио и помощь с резюме.</li>
     </ul>
-  </main>
-
-  <footer>© 2026 Кофейня «Зерно»</footer>
+    <p><a class="btn" href="contacts.html">Записаться на курс</a></p>
+  </section>
+  <section class="content">
+    <h2>Почему выбирают «КодСтарт»</h2>
+    <img class="img-wide" src="assets/courses.png" alt="Карточки курсов: веб-разработка, Python с нуля и тестирование ПО">
+    <p>Программы рассчитаны на новичков: не нужно заранее знать языки программирования. Достаточно компьютера, интернета и желания учиться.</p>
+  </section>
+</main>
+<footer>
+<p><a href="index.html">Главная</a> · <a href="courses.html">Курсы</a> · <a href="about.html">О нас</a> · <a href="teachers.html">Преподаватели</a> · <a href="reviews.html">Отзывы</a> · <a href="news.html">Новости</a> · <a href="faq.html">FAQ</a> · <a href="contacts.html">Контакты</a></p>
+<p>&copy; 2026 Онлайн-школа «КодСтарт». Учебный сайт для лабораторных работ по оптимизации веб-приложений.</p>
+</footer>
 </body>
 </html>
